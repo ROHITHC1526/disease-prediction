@@ -69,11 +69,10 @@ models/temp/
 models/cache/
 
 # KEEP production trained models
-!backend/models/
-!backend/models/*.pkl
-!backend/models/*.joblib
-!backend/models/*.keras
-
+!models/
+!models/*.pkl
+!models/*.joblib
+!models/*.keras
 
 # =========================
 # DATASETS
