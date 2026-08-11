@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+motor
+pymongo
+passlib[bcrypt]
+python-jose[cryptography]
+scikit-learn
+xgboost
+shap
+pandas
+numpy
+fpdf2
+python-multipart
+pydantic
+pydantic-settings
